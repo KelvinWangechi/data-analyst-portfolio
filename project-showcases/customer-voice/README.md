@@ -6,7 +6,9 @@ A meal subscription should make someone's week easier. A price complaint could m
 
 ## The decision
 
-Among 152 written responses attached to “Too expensive,” 49 explicitly mention difficulty paying, 44 mention value for money and 36 mention delivery flexibility or pause control. These groups overlap. I would retain price as a hypothesis, investigate the pause experience for customers whose schedules change, and test a focused intervention only after confirming the friction.
+This case comes from a real problem I worked on: finding out what customers mean when they choose “Too expensive.” The real customers' records are confidential, so everything here runs on stand-in data. The counts show how the method works and are not the real customers' results.
+
+Among the 152 written responses in the stand-in data attached to “Too expensive,” 49 explicitly mention difficulty paying, 44 mention value for money and 36 mention delivery flexibility or pause control. These groups overlap. I would retain price as a hypothesis, investigate the pause experience for customers whose schedules change, and test a focused intervention only after confirming the friction.
 
 The counts are descriptive. They do not establish a treatment effect or rule out unmentioned concerns. [Data, scope and assumptions](data/README.md) explain how to interpret them.
 

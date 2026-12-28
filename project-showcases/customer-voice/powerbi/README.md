@@ -49,4 +49,4 @@ python powerbi/build_checks.py
 
 ## Boundaries
 
-The data are the case's synthetic meal-subscription scenario; see [data and research design](../data/README.md). The report describes that dataset and makes no claim about a real business. AI assisted with the project files and measures; every published value is tied to the independent checks above.
+The question comes from a real problem I worked on. The real customers' records are confidential, so the report runs on the case's stand-in data; see [data and research design](../data/README.md). Its figures show how the method works and are not the real customers' results. AI assisted with the project files and measures; every published value is tied to the independent checks above.

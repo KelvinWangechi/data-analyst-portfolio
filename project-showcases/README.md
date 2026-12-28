@@ -16,7 +16,7 @@ An analysis of 16,472 children shows different schooling-exclusion patterns acro
 
 ## Customer voice
 
-Among 152 written responses attached to “Too expensive,” 49 mention difficulty paying, 44 mention value for money and 36 mention delivery flexibility or pause control. Read the exact supporting words, change a coding decision and see what the evidence supports.
+A real problem I worked on, shown with stand-in data because the real customers' records are confidential. Among 152 written responses in that data attached to “Too expensive,” 49 mention difficulty paying, 44 mention value for money and 36 mention delivery flexibility or pause control. Read the exact supporting words, change a coding decision and see what the evidence supports.
 
 [Read the interactive case](https://kelvinwangechi.github.io/data-analyst-portfolio/project-showcases/customer-voice/) · [Inspect the R analysis](customer-voice/analysis.R) · [Inspect the SQL](customer-voice/queries.sql) · [Power BI report](customer-voice/powerbi/)
 

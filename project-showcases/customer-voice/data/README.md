@@ -2,7 +2,9 @@
 
 ## Provenance
 
-This is an original, reproducible meal-subscription scenario generated with seed 4817. Customer records, survey responses and orders are synthetic; feedback wording and reference theme assignments are authored. There is no client engagement, independent human-labelled validation set or measured business improvement behind these figures. The dataset demonstrates a research workflow, and its distributions reflect the generator's assumptions. The kitchen artwork is an original generated illustration. Source hashes are recorded in `manifest.json`.
+The question comes from a real problem I worked on: finding out what customers mean when they choose “Too expensive.” The real customers' records are confidential, so none of them are used here. The customers, survey responses and orders in these files are synthetic stand-ins, generated with seed 4817 so that anyone can rerun the analysis. The feedback wording and reference theme assignments were written for this case.
+
+The figures show how the method works and reflect the generator's assumptions. They are not the real customers' results, and there is no independent human-labelled validation set or measured business improvement behind them. The kitchen artwork is an original generated illustration. Source hashes are recorded in `manifest.json`.
 
 ## The question
 
@@ -16,7 +18,7 @@ The question order is defined by `open-first-1`:
 2. Structured reason: “Which of these best describes your main concern?” Too expensive / Does not fit my week / Service issue / Other. The coarse categories are intentionally examined for information loss.
 3. Satisfaction: a five-point item about the most recent experience. It is retained in the schema but is not used to support the published decision.
 
-One record per responding customer. Do not imply the instrument has been field-tested. For deployment with actual respondents, obtain permission to analyse linked records and separate permission to quote, redact identifiers before inference, and record question versions. The scenario contains no personal contact data.
+One record per responding customer. The stand-in data cannot show how real respondents would answer this instrument. For deployment with actual respondents, obtain permission to analyse linked records and separate permission to quote, redact identifiers before inference, and record question versions. The files contain no personal contact data.
 
 ## Grain and coverage
 
@@ -56,4 +58,4 @@ The finding supports which questions to investigate; it does not identify a best
 
 ## Influences
 
-Chris Chapman and Elea McDonnell Feit's [R for Marketing Research and Analytics](https://r-marketing.r-forge.r-project.org/) informed the research principles. Desirée De Leon and Hasse Walum's [Teacups, Giraffes, & Statistics](https://tinystats.github.io/teacups-giraffes-and-statistics/) informed the relationship between narrative and exploration. The scenario, text, code and illustration are original.
+Chris Chapman and Elea McDonnell Feit's [R for Marketing Research and Analytics](https://r-marketing.r-forge.r-project.org/) informed the research principles. Desirée De Leon and Hasse Walum's [Teacups, Giraffes, & Statistics](https://tinystats.github.io/teacups-giraffes-and-statistics/) informed the relationship between narrative and exploration. The stand-in data, text, code and illustration are original.
