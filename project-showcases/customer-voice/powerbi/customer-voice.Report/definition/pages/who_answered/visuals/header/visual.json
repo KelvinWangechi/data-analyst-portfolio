@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Meal subscription customers invited to give feedback. Synthetic scenario; see the case data notes.",
+                    "value": "Customers invited to give feedback. A real problem, shown with stand-in data; see the case data notes.",
                     "textStyle": {
                       "fontSize": "13pt",
                       "color": "#5A5A5A"
